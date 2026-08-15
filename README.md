@@ -1,3 +1,5 @@
+
+
 # docker-compose-demo
 
 ## Prepare
@@ -24,4 +26,4 @@ replace the `server_name` with the value in step 1
 ```
 ./install.sh  docker-compose.pro.yml
 ```
-#### 4.visit [your.domain.com](your.domain.com) with your browser
+#### 4.visit http://your.domain.com:4443 with your browser
